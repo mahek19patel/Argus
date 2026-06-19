@@ -1,9 +1,11 @@
-# Argus ◉ AI Video Intelligence System
+# Argus, AI Video Intelligence System
 
 > **Watch less. Know more.**  
 > Argus is an advanced, production-grade video intelligence application that converts raw, long-form video and audio content (both YouTube URLs and local uploads) into structured, queryable intelligence. 
 
 Argus combines a **multistage audio processing pipeline**, **hybrid local/remote transcription services**, **hierarchical LLM summarization**, and a **retrieval-augmented generation (RAG) conversational agent** wrapped in an elegant, publication-grade editorial Streamlit UI.
+
+Deployment Note: **The deployed Streamlit application is for UI demonstration purposes only. Since the system utilizes a local Whisper model for transcription, you must clone the repository and run it locally to use the full analysis pipeline.**
 
 ---
 
