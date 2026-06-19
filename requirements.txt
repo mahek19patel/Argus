@@ -47,3 +47,4 @@ requests>=2.32.0
 yt-dlp
 certifi
 openai-whisper
+audioop-lts
